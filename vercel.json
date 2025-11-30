@@ -1,0 +1,5 @@
+{
+  "name": "islombek-ielts",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
+

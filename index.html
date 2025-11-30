@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islombek IELTS - Professional Ta'lim Platformasi</title>
+    <meta name="description" content="Islombek IELTS - O'zbekistonning eng yaxshi IELTS tayyorgarlik platformasi. AI tahlil, real exam muhiti.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo" onclick="showPage('home')">
+                <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+                Islombek <span>IELTS</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#" onclick="showPage('home')" class="nav-link active">Bosh sahifa</a>
+                <a href="#" onclick="showPage('reading')" class="nav-link">Reading</a>
+                <a href="#" onclick="showPage('listening')" class="nav-link">Listening</a>
+                <a href="#" onclick="showPage('writing')" class="nav-link">Writing</a>
+                <a href="#" onclick="showPage('speaking')" class="nav-link">Speaking</a>
+                <a href="#" onclick="showPage('results')" class="nav-link">Natijalar</a>
+            </div>
+            <div class="nav-actions">
+                <div id="user-area"></div>
+                <button class="mobile-menu" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-bg"></div>
+                <div class="container hero-content">
+                    <div class="hero-text">
+                        <div class="hero-badge"><i class="fas fa-star"></i> O'zbekistonning #1 IELTS Platformasi</div>
+                        <h1 class="hero-title">IELTS <span class="gradient-text">8.0+</span><br>Maqsadingizga Erishing</h1>
+                        <p class="hero-desc">Islombek IELTS - AI texnologiyasi bilan kuchaytirilgan professional tayyorgarlik platformasi.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary btn-lg" onclick="showPage('reading')"><i class="fas fa-play"></i> Testni Boshlash</button>
+                            <button class="btn btn-secondary btn-lg" onclick="openModal('register')"><i class="fas fa-user-plus"></i> Ro'yxatdan O'tish</button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="score-card">
+                            <div class="score-number">8.0</div>
+                            <div class="score-label">Maqsad Ball</div>
+                            <div class="score-badge">🎯 Erishish mumkin!</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container stats-bar">
+                    <div class="stat-item"><div class="stat-value">5,000+</div><div class="stat-label">Talabalar</div></div>
+                    <div class="stat-item"><div class="stat-value">500+</div><div class="stat-label">Testlar</div></div>
+                    <div class="stat-item"><div class="stat-value">7.5</div><div class="stat-label">O'rtacha Ball</div></div>
+                    <div class="stat-item"><div class="stat-value">98%</div><div class="stat-label">Mamnunlik</div></div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Nima Uchun <span class="gradient-text">Islombek IELTS</span>?</h2>
+                        <p class="section-desc">Eng zamonaviy texnologiyalar bilan IELTS tayyorgarligingizni yangi bosqichga olib chiqing</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card"><div class="feature-icon"><i class="fas fa-robot"></i></div><h3>AI Examiner</h3><p>Writing va Speaking javoblaringizni sun'iy intellekt tahlil qiladi</p></div>
+                        <div class="feature-card"><div class="feature-icon"><i class="fas fa-clock"></i></div><h3>Real Exam</h3><p>Haqiqiy IELTS imtihonidek muhit</p></div>
+                        <div class="feature-card"><div class="feature-icon"><i class="fas fa-chart-line"></i></div><h3>Progress Tracking</h3><p>Natijalaringizni kuzating</p></div>
+                        <div class="feature-card"><div class="feature-icon"><i class="fas fa-infinity"></i></div><h3>Cheksiz Mashq</h3><p>500+ test bilan mashq qiling</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section" style="background: var(--bg-card); border-top: 1px solid var(--border);">
+                <div class="container">
+                    <div class="section-header"><h2 class="section-title">IELTS Bo'limlari</h2></div>
+                    <div class="modules-grid">
+                        <div class="module-card" onclick="showPage('reading')"><div class="module-icon reading"><i class="fas fa-book-reader"></i></div><div class="module-info"><h3>Reading</h3><p>60 daqiqa • 40 savol</p></div><i class="fas fa-arrow-right"></i></div>
+                        <div class="module-card" onclick="showPage('listening')"><div class="module-icon listening"><i class="fas fa-headphones"></i></div><div class="module-info"><h3>Listening</h3><p>30 daqiqa • 40 savol</p></div><i class="fas fa-arrow-right"></i></div>
+                        <div class="module-card" onclick="showPage('writing')"><div class="module-icon writing"><i class="fas fa-pen-fancy"></i></div><div class="module-info"><h3>Writing</h3><p>60 daqiqa • AI tahlil</p></div><i class="fas fa-arrow-right"></i></div>
+                        <div class="module-card" onclick="showPage('speaking')"><div class="module-icon speaking"><i class="fas fa-microphone"></i></div><div class="module-info"><h3>Speaking</h3><p>11-14 daqiqa • AI tahlil</p></div><i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="footer">
+                <div class="container">
+                    <div class="footer-content">
+                        <div class="footer-logo">Islombek <span>IELTS</span></div>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-bottom"><p>© 2024 Islombek IELTS</p></div>
+                </div>
+            </footer>
+        </section>
+
+        <!-- Reading Page -->
+        <section id="reading" class="page">
+            <div class="container">
+                <div class="page-header"><h1><i class="fas fa-book-reader"></i> Reading Test</h1><div class="timer" id="reading-timer">60:00</div></div>
+                <div id="reading-content">
+                    <div class="test-intro"><h2>📚 IELTS Reading Practice</h2><p>60 daqiqa ichida savollarga javob bering</p><button class="btn btn-primary btn-lg" onclick="startReadingTest()"><i class="fas fa-play"></i> Testni Boshlash</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Listening Page -->
+        <section id="listening" class="page">
+            <div class="container">
+                <div class="page-header"><h1><i class="fas fa-headphones"></i> Listening Test</h1><div class="timer" id="listening-timer">30:00</div></div>
+                <div id="listening-content">
+                    <div class="test-intro"><h2>🎧 IELTS Listening Practice</h2><p>Audio tinglang va savollarga javob bering</p><button class="btn btn-primary btn-lg" onclick="startListeningTest()"><i class="fas fa-play"></i> Testni Boshlash</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Writing Page -->
+        <section id="writing" class="page">
+            <div class="container">
+                <div class="page-header"><h1><i class="fas fa-pen-fancy"></i> Writing Test</h1><div class="timer" id="writing-timer">60:00</div></div>
+                <div class="writing-container">
+                    <div class="task-tabs">
+                        <button class="task-tab" onclick="selectWritingTask('task1')">Task 1 (150 so'z)</button>
+                        <button class="task-tab active" onclick="selectWritingTask('task2')">Task 2 (250 so'z)</button>
+                    </div>
+                    <div class="writing-question" id="writing-question">
+                        <h3>Task 2 - Essay</h3>
+                        <p>Some people believe that technology has made our lives more complicated. Others argue that it has simplified our daily routines. Discuss both views and give your own opinion.</p>
+                        <p class="word-req">Write at least 250 words.</p>
+                    </div>
+                    <div class="writing-area">
+                        <textarea id="writing-answer" placeholder="Javobingizni shu yerga yozing..." oninput="updateWordCount()"></textarea>
+                        <div class="writing-footer">
+                            <div class="word-count">So'zlar: <span id="word-count">0</span></div>
+                            <button class="btn btn-primary" onclick="submitWriting()"><i class="fas fa-paper-plane"></i> AI Tahlilga Yuborish</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Speaking Page -->
+        <section id="speaking" class="page">
+            <div class="container">
+                <div class="page-header"><h1><i class="fas fa-microphone"></i> Speaking Test</h1><div class="timer" id="speaking-timer">--:--</div></div>
+                <div class="speaking-container">
+                    <div class="part-tabs">
+                        <button class="part-tab active" onclick="selectSpeakingPart('part1')">Part 1</button>
+                        <button class="part-tab" onclick="selectSpeakingPart('part2')">Part 2</button>
+                        <button class="part-tab" onclick="selectSpeakingPart('part3')">Part 3</button>
+                    </div>
+                    <div class="speaking-question" id="speaking-question"><h3>Part 1: Introduction</h3><p id="current-speaking-q">What is your full name?</p></div>
+                    <div class="mic-area">
+                        <button class="mic-button" id="mic-button" onclick="toggleRecording()"><i class="fas fa-microphone"></i></button>
+                        <p class="mic-status" id="mic-status">Bosing va gapiring</p>
+                    </div>
+                    <div class="transcript-box" id="transcript-box"><h4>Sizning javobingiz:</h4><p id="transcript-text"></p><button class="btn btn-primary" onclick="submitSpeaking()"><i class="fas fa-paper-plane"></i> AI Tahlilga Yuborish</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Page -->
+        <section id="results" class="page">
+            <div class="container">
+                <div class="page-header"><h1><i class="fas fa-chart-bar"></i> Natijalar</h1></div>
+                <div class="results-grid">
+                    <div class="overall-card"><div class="score-ring" id="overall-band">6.5</div><h3>Overall Band Score</h3></div>
+                    <div class="breakdown-card">
+                        <h3>Bo'limlar bo'yicha</h3>
+                        <div class="score-row"><span class="score-label">Reading</span><div class="score-bar"><div class="score-fill" id="reading-bar" style="width: 70%"></div></div><span class="score-value" id="reading-score">7.0</span></div>
+                        <div class="score-row"><span class="score-label">Listening</span><div class="score-bar"><div class="score-fill" id="listening-bar" style="width: 65%"></div></div><span class="score-value" id="listening-score">6.5</span></div>
+                        <div class="score-row"><span class="score-label">Writing</span><div class="score-bar"><div class="score-fill" id="writing-bar" style="width: 60%"></div></div><span class="score-value" id="writing-score">6.0</span></div>
+                        <div class="score-row"><span class="score-label">Speaking</span><div class="score-bar"><div class="score-fill" id="speaking-bar" style="width: 65%"></div></div><span class="score-value" id="speaking-score">6.5</span></div>
+                    </div>
+                </div>
+                <div class="history-card"><h3>📜 Test Tarixi</h3><div id="history-list"></div></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('login')">&times;</button>
+            <h2>🔐 Kirish</h2>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group"><label>Email</label><input type="email" id="login-email" class="input" required></div>
+                <div class="form-group"><label>Parol</label><input type="password" id="login-password" class="input" required></div>
+                <button type="submit" class="btn btn-primary btn-block">Kirish</button>
+            </form>
+            <p class="modal-footer">Akkountingiz yo'qmi? <a href="#" onclick="switchModal('register')">Ro'yxatdan o'ting</a></p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="register-modal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('register')">&times;</button>
+            <h2>📝 Ro'yxatdan O'tish</h2>
+            <form onsubmit="handleRegister(event)">
+                <div class="form-group"><label>Ism</label><input type="text" id="register-name" class="input" required></div>
+                <div class="form-group"><label>Email</label><input type="email" id="register-email" class="input" required></div>
+                <div class="form-group"><label>Parol</label><input type="password" id="register-password" class="input" required></div>
+                <div class="form-group"><label>Maqsad Ball</label><select id="register-target" class="input"><option value="6.5">6.5</option><option value="7.0" selected>7.0</option><option value="7.5">7.5</option><option value="8.0">8.0</option></select></div>
+                <button type="submit" class="btn btn-primary btn-block">Ro'yxatdan O'tish</button>
+            </form>
+            <p class="modal-footer">Akkountingiz bormi? <a href="#" onclick="switchModal('login')">Kiring</a></p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="feedback-modal">
+        <div class="modal modal-lg">
+            <button class="modal-close" onclick="closeModal('feedback')">&times;</button>
+            <h2>🤖 AI Tahlil Natijasi</h2>
+            <div id="feedback-content"></div>
+        </div>
+    </div>
+
+    <!-- AI Chat -->
+    <div class="ai-widget">
+        <div class="ai-chat" id="ai-chat">
+            <div class="ai-header"><span><i class="fas fa-robot"></i> IELTS Yordamchi</span><button onclick="toggleAiChat()">&times;</button></div>
+            <div class="ai-messages" id="ai-messages"><div class="ai-msg bot">Salom! 👋 IELTS bo'yicha savolingiz bormi?</div></div>
+            <div class="ai-input"><input type="text" id="ai-input" placeholder="Savol yozing..." onkeypress="if(event.key==='Enter')sendAiMessage()"><button onclick="sendAiMessage()"><i class="fas fa-paper-plane"></i></button></div>
+        </div>
+        <button class="ai-toggle" onclick="toggleAiChat()"><i class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
